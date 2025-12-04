@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "hrms_workflow": "./app/langgraph/workflows.py:hrms_workflow"
+  },
+  "env": ".env"
+}

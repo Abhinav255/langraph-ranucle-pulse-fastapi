@@ -1,0 +1,24 @@
+fastapi==0.115.6
+uvicorn[standard]==0.38.0
+motor==3.3.2
+pymongo==4.6.3
+pydantic>=2.7.4,<3.0.0
+pydantic-settings==2.6.1
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.0.1
+python-multipart==0.0.6
+email-validator
+python-dotenv>=1.0.0
+
+# LangChain ecosystem - compatible versions
+langchain-core>=0.3.64
+langsmith>=0.3.45
+langchain>=0.3.7
+langchain-openai==0.2.8
+langchain-community>=0.3.7
+
+# LangGraph - latest compatible versions
+langgraph>=1.0.0
+langgraph-checkpoint>=3.0.0
+langgraph-cli[inmem]>=0.4.0
